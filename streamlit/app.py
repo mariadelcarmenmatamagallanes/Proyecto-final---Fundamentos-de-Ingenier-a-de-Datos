@@ -6,6 +6,7 @@ import numpy as np
 import joblib
 import json
 import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 # ── Configuración de la aplicación ──────────────────
 
