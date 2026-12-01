@@ -307,28 +307,18 @@ with tab2:
 
             with columnas_form[i % 2]:
 
-                modificar = st.checkbox(
-                    f'Modificar {etiqueta.lower()}',
-                    key=f'modificar_{variable}'
+                nuevo_valor = st.number_input(
+                    etiqueta,
+                    value=float(valor) if pd.notna(valor) else None,
+                    step=0.01,
+                    format='%.2f',
+                    key=f'{cliente_id}_{variable}',
+                    placeholder='No disponible'
                 )
 
-                if modificar:
-
-                    nuevo_valor = st.number_input(
-                        etiqueta,
-                        value=float(valor) if pd.notna(valor) else 0.0,
-                        key=f'{cliente_id}_{variable}'
-                    )
-
-                    entrada.loc[:, variable] = nuevo_valor
-
-                else:
-
-                    st.write(
-                        f'**{etiqueta}:** '
-                        f'{valor:.2f}' if pd.notna(valor)
-                        else f'**{etiqueta}:** No disponible'
-                    )
+                entrada.loc[:, variable] = (
+                    nuevo_valor if nuevo_valor is not None else np.nan
+                )
 
         st.caption(
             'Las demás variables conservan los valores '
