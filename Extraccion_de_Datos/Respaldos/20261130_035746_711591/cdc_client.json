@@ -1,0 +1,13 @@
+{
+  "dataset_label": "telecom_client",
+  "source_table": "raw_client",
+  "target_table": "extracted_client",
+  "execution_at": "2026-11-29T05:37:29.339503+00:00",
+  "load_type": "delta",
+  "previous_row_count": 100000,
+  "current_row_count": 100000,
+  "inserted": 0,
+  "updated": 0,
+  "deleted": 0,
+  "unchanged": 100000
+}

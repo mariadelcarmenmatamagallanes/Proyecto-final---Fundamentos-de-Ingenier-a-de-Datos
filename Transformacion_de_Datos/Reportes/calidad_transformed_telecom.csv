@@ -1,0 +1,17 @@
+﻿Dataset,Indicador,Antes,Después,Diferencia
+client,filas,100000,100000,0
+client,columnas_negocio,50,45,-5
+client,celdas_nulas,337974,142574,-195400
+client,celdas_con_U,595288,0,-595288
+client,duplicados_exactos,0,0,0
+client,duplicados_por_llave,0,0,0
+client,id_nulos,0,0,0
+client,celdas_con_espacios,0,0,0
+record,filas,100000,100000,0
+record,columnas_negocio,51,51,0
+record,celdas_nulas,4995,4995,0
+record,celdas_con_U,0,0,0
+record,duplicados_exactos,0,0,0
+record,duplicados_por_llave,0,0,0
+record,id_nulos,0,0,0
+record,celdas_con_espacios,0,0,0

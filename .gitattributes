@@ -1,0 +1,2 @@
+*.db filter=lfs diff=lfs merge=lfs -text
+Extraccion_de_Datos/Exportaciones/extracted_record.json filter=lfs diff=lfs merge=lfs -text

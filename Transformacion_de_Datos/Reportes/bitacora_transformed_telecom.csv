@@ -1,0 +1,51 @@
+﻿paso,dataset,operacion,detalle,afectados,justificacion
+3.1,client,Normalización de columnas,"{'HHstatin': 'h_hstatin', 'Customer_ID': 'customer_id'}",2,Estandarizar nombres para facilitar JOIN y consultas SQL.
+3.1,record,Normalización de columnas,"{'rev_Mean': 'rev_mean', 'mou_Mean': 'mou_mean', 'totmrc_Mean': 'totmrc_mean', 'da_Mean': 'da_mean', 'ovrmou_Mean': 'ovrmou_mean', 'ovrrev_Mean': 'ovrrev_mean', 'vceovr_Mean': 'vceovr_mean', 'datovr_Mean': 'datovr_mean', 'roam_Mean': 'roam_mean', 'drop_vce_Mean': 'drop_vce_mean', 'drop_dat_Mean': 'drop_dat_mean', 'blck_vce_Mean': 'blck_vce_mean', 'blck_dat_Mean': 'blck_dat_mean', 'unan_vce_Mean': 'unan_vce_mean', 'unan_dat_Mean': 'unan_dat_mean', 'plcd_vce_Mean': 'plcd_vce_mean', 'plcd_dat_Mean': 'plcd_dat_mean', 'recv_vce_Mean': 'recv_vce_mean', 'recv_sms_Mean': 'recv_sms_mean', 'comp_vce_Mean': 'comp_vce_mean', 'comp_dat_Mean': 'comp_dat_mean', 'custcare_Mean': 'custcare_mean', 'ccrndmou_Mean': 'ccrndmou_mean', 'cc_mou_Mean': 'cc_mou_mean', 'inonemin_Mean': 'inonemin_mean', 'threeway_Mean': 'threeway_mean', 'mou_cvce_Mean': 'mou_cvce_mean', 'mou_cdat_Mean': 'mou_cdat_mean', 'mou_rvce_Mean': 'mou_rvce_mean', 'owylis_vce_Mean': 'owylis_vce_mean', 'mouowylisv_Mean': 'mouowylisv_mean', 'iwylis_vce_Mean': 'iwylis_vce_mean', 'mouiwylisv_Mean': 'mouiwylisv_mean', 'peak_vce_Mean': 'peak_vce_mean', 'peak_dat_Mean': 'peak_dat_mean', 'mou_peav_Mean': 'mou_peav_mean', 'mou_pead_Mean': 'mou_pead_mean', 'opk_vce_Mean': 'opk_vce_mean', 'opk_dat_Mean': 'opk_dat_mean', 'mou_opkv_Mean': 'mou_opkv_mean', 'mou_opkd_Mean': 'mou_opkd_mean', 'drop_blk_Mean': 'drop_blk_mean', 'attempt_Mean': 'attempt_mean', 'complete_Mean': 'complete_mean', 'callfwdv_Mean': 'callfwdv_mean', 'callwait_Mean': 'callwait_mean', 'Customer_ID': 'customer_id'}",47,Estandarizar nombres para facilitar JOIN y consultas SQL.
+3.2,client,Limpieza de texto,No se encontraron espacios innecesarios,0,Verificar la consistencia del formato de texto.
+3.2,record,Limpieza de texto,No se encontraron espacios innecesarios,0,Verificar la consistencia del formato de texto.
+3.3,client,Conversión de U a nulos,new_cell,66914,Representar los valores desconocidos como información faltante.
+3.3,client,Conversión de U a nulos,crclscod,480,Representar los valores desconocidos como información faltante.
+3.3,client,Conversión de U a nulos,prizm_social_one,23613,Representar los valores desconocidos como información faltante.
+3.3,client,Conversión de U a nulos,dualband,222,Representar los valores desconocidos como información faltante.
+3.3,client,Conversión de U a nulos,marital,37333,Representar los valores desconocidos como información faltante.
+3.3,client,Conversión de U a nulos,ethnic,10945,Representar los valores desconocidos como información faltante.
+3.3,client,Conversión de U a nulos,kid0_2,94256,Representar los valores desconocidos como información faltante.
+3.3,client,Conversión de U a nulos,kid3_5,93572,Representar los valores desconocidos como información faltante.
+3.3,client,Conversión de U a nulos,kid6_10,90195,Representar los valores desconocidos como información faltante.
+3.3,client,Conversión de U a nulos,kid11_15,89454,Representar los valores desconocidos como información faltante.
+3.3,client,Conversión de U a nulos,kid16_17,88304,Representar los valores desconocidos como información faltante.
+3.3,client,Eliminación de columna,kid0_2: 95.99% de nulos,95988,Excluir variables con información insuficiente para el análisis de churn.
+3.3,client,Eliminación de columna,kid3_5: 95.30% de nulos,95304,Excluir variables con información insuficiente para el análisis de churn.
+3.3,client,Eliminación de columna,kid6_10: 91.93% de nulos,91927,Excluir variables con información insuficiente para el análisis de churn.
+3.3,client,Eliminación de columna,kid11_15: 91.19% de nulos,91186,Excluir variables con información insuficiente para el análisis de churn.
+3.3,client,Eliminación de columna,kid16_17: 90.04% de nulos,90036,Excluir variables con información insuficiente para el análisis de churn.
+3.3,client,Tratamiento de nulos categóricos,new_cell,66914,Conservar la ausencia de información como una categoría explícita.
+3.3,client,Tratamiento de nulos categóricos,crclscod,480,Conservar la ausencia de información como una categoría explícita.
+3.3,client,Tratamiento de nulos categóricos,prizm_social_one,31001,Conservar la ausencia de información como una categoría explícita.
+3.3,client,Tratamiento de nulos categóricos,area,40,Conservar la ausencia de información como una categoría explícita.
+3.3,client,Tratamiento de nulos categóricos,dualband,223,Conservar la ausencia de información como una categoría explícita.
+3.3,client,Tratamiento de nulos categóricos,refurb_new,1,Conservar la ausencia de información como una categoría explícita.
+3.3,client,Tratamiento de nulos categóricos,hnd_webcap,10189,Conservar la ausencia de información como una categoría explícita.
+3.3,client,Tratamiento de nulos categóricos,ownrent,33706,Conservar la ausencia de información como una categoría explícita.
+3.3,client,Tratamiento de nulos categóricos,dwlltype,31909,Conservar la ausencia de información como una categoría explícita.
+3.3,client,Tratamiento de nulos categóricos,marital,39065,Conservar la ausencia de información como una categoría explícita.
+3.3,client,Tratamiento de nulos categóricos,infobase,22079,Conservar la ausencia de información como una categoría explícita.
+3.3,client,Tratamiento de nulos categóricos,h_hstatin,37923,Conservar la ausencia de información como una categoría explícita.
+3.3,client,Tratamiento de nulos categóricos,dwllsize,38308,Conservar la ausencia de información como una categoría explícita.
+3.3,client,Tratamiento de nulos categóricos,ethnic,12677,Conservar la ausencia de información como una categoría explícita.
+3.3,client,Tratamiento de nulos categóricos,creditcd,1732,Conservar la ausencia de información como una categoría explícita.
+3.3,client,Conservación de nulos numéricos,"{'numbcars': 49366, 'lor': 30190, 'income': 25436, 'adults': 23019, 'avg6mou': 2839, 'avg6qty': 2839, 'avg6rev': 2839, 'truck': 1732, 'forgntvl': 1732, 'rv': 1732, 'hnd_price': 847, 'phones': 1, 'models': 1, 'eqpdays': 1}",142574,Realizar la imputación únicamente con los datos de entrenamiento.
+3.3,record,Conservación de nulos numéricos,"{'change_mou': 891, 'change_rev': 891, 'rev_mean': 357, 'totmrc_mean': 357, 'mou_mean': 357, 'da_mean': 357, 'ovrmou_mean': 357, 'vceovr_mean': 357, 'ovrrev_mean': 357, 'roam_mean': 357, 'datovr_mean': 357}",4995,Realizar la imputación únicamente con los datos de entrenamiento.
+3.4,client,Eliminación de duplicados exactos,Columnas de negocio,0,Evitar registros repetidos durante el análisis y entrenamiento.
+3.4,record,Eliminación de duplicados exactos,Columnas de negocio,0,Evitar registros repetidos durante el análisis y entrenamiento.
+3.4,client,Validación de llave de negocio,customer_id,0,Garantizar una fila por cliente para la integración 1:1.
+3.4,record,Validación de llave de negocio,customer_id,0,Garantizar una fila por cliente para la integración 1:1.
+3.5,client,Diagnóstico de consistencia,uniqsubs y actvsubs,0,Evaluar la coherencia de las cantidades de suscripciones.
+3.5,record,Validación de rango,churn: valores permitidos 0 y 1,0,Garantizar una variable objetivo válida para clasificación binaria.
+3.5,telecom,Validación de consistencia entre datasets,Correspondencia mediante customer_id,0,Garantizar la integración sin pérdida de clientes.
+3.6,client,Conversión de tipos,"{'new_cell': 'object → string', 'crclscod': 'object → string', 'asl_flag': 'object → string', 'prizm_social_one': 'object → string', 'area': 'object → string', 'dualband': 'object → string', 'refurb_new': 'object → string', 'hnd_webcap': 'object → string', 'ownrent': 'object → string', 'dwlltype': 'object → string', 'marital': 'object → string', 'infobase': 'object → string', 'h_hstatin': 'object → string', 'dwllsize': 'object → string', 'ethnic': 'object → string', 'creditcd': 'object → string', 'customer_id': 'int64 → string'}",17,Estandarizar tipos para almacenamiento y procesamiento posterior.
+3.6,record,Conversión de tipos,"{'churn': 'int64 → int8', 'customer_id': 'int64 → string'}",2,Estandarizar tipos para almacenamiento y procesamiento posterior.
+3.7,telecom,Integración mediante INNER JOIN,Record + Client mediante customer_id (1:1),100000,"Integrar las características del cliente y sus registros de consumo para predecir el abandono, conservando la trazabilidad de ambos orígenes."
+3.8,telecom,Creación de columna derivada,proporcion_suscripciones_activas,100000,Representar la proporción de suscripciones que permanecen activas.
+3.8,telecom,Creación de columna derivada,diferencia_suscripciones,100000,Medir la diferencia entre las suscripciones únicas y activas.
+3.9,telecom,Incorporación de metadatos,"_transformed_at, _transform_version",100000,Identificar la fecha y versión de las reglas de transformación.

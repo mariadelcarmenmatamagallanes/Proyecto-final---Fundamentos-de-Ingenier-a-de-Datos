@@ -1,0 +1,17 @@
+{
+  "dataset": "client",
+  "batch_id": "20261130_035746_711591",
+  "extracted_at": "2026-11-30T03:57:46.711704+00:00",
+  "source_table": "raw_client",
+  "target_table": "extracted_client",
+  "join_key": "Customer_ID",
+  "hash_algorithm": "SHA-256",
+  "previous_rows": 100000,
+  "current_rows": 100000,
+  "changes": {
+    "insertados": 0,
+    "actualizados": 0,
+    "eliminados": 0,
+    "sin_cambios": 100000
+  }
+}
