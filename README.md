@@ -38,8 +38,11 @@ python -m pip install -r streamlit/requirements.txt
 streamlit run streamlit/app.py
 ```
 
-La aplicación lee `serving.db`, `modelo.joblib`,
-`configuracion_modelo.json` y los CSV de métricas desde el directorio
-`streamlit/`. Esos archivos se generan o actualizan en los notebooks de
-modelado y Machine Learning; si vuelves a entrenar el modelo, ejecuta
-`Codes/MACHINE_LEARNING.ipynb` antes de iniciar la aplicación.
+La aplicación cambia su directorio de trabajo al de `streamlit/app.py`
+al iniciar. Por eso encuentra `serving.db`, `modelo.joblib`,
+`configuracion_modelo.json` y los CSV de métricas dentro de `streamlit/`
+al descargar el repositorio; no requiere que ajustes rutas de Google
+Drive para ejecutar la app. Estos archivos se generan o actualizan en
+los notebooks de modelado y Machine Learning; si vuelves a entrenar el
+modelo, ejecuta `Codes/MACHINE_LEARNING.ipynb` antes de iniciar la
+aplicación.
