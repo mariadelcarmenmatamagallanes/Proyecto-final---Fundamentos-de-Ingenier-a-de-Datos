@@ -87,6 +87,8 @@ Las rutas de datos esperadas por el pipeline son:
 
 ## Ejecutar Streamlit sin configurar las rutas del pipeline
 
+También puedes abrir la [versión desplegada en Streamlit](https://proyecto-final---fundamentos-de-ingenier-a-de-datos-itddcas46g.streamlit.app/) sin instalar dependencias ni configurar las rutas localmente.
+
 Desde la raíz del repositorio, instala las dependencias de la aplicación
 y levántala con Streamlit:
 
